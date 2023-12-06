@@ -1,4 +1,8 @@
-Configuration files for HTTPS scenario: IP addresses, routes, certificates, Apache server.
+# Configuration files for Kathará HTTPS scenario:
+-  IP addresses, routes, certificates, Apache server.
+
+![](figs/TLS13.png)
+
 
 pc1(eth0) -------r1(eth0) r1(eth1) ------ r2(eth0) r2(eth1) ------ pc2(eth0)
 
