@@ -6,7 +6,7 @@
 
 pc1(eth0) -------r1(eth0) r1(eth1) ------ r2(eth0) r2(eth1) ------ pc2(eth0)
 
-<img src="./figs/TLS13.png"
+<img src="https hhtps/figs/TLS13.png"
      alt="TLS handshake"
      style="float: left; margin-right: 10px;" />
 
